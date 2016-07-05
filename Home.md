@@ -4,17 +4,17 @@ Welcome to the OpenBMC linux wiki!
  * i2c dma
 
 ## To submit
- * Flash
+ * Flash (Milton)
  * GPIO
- * Pinmux
+ * Pinmux (Andrew)
  * I2C
  * GPIO
  * BT
  * Vuart (rewrite required?)
 
 ## Submitted for review
- * NC-SI
- * clk driver
+ * NC-SI (Gavin)
+ * clk driver (Joel)
 
 ## Staged for 4.8:
  * Clocksource
