@@ -5,10 +5,9 @@ Welcome to the OpenBMC linux wiki!
 
 ## To submit
  * Flash (Milton)
- * GPIO
  * Pinmux ([RFC](https://lkml.org/lkml/2016/5/6/25)) (Andrew)
- * I2C
  * GPIO
+ * I2C
  * BT
  * Vuart (rewrite required?)
 
