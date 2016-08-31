@@ -14,7 +14,7 @@ Welcome to the OpenBMC linux wiki!
  * Pinmux and GPIO (https://lkml.org/lkml/2016/8/30/61) (Andrew)
 
 ## Staged for 4.9
- * [NCSI](http://marc.info/?l=linux-netdev&m=146752399907600&w=2) (Gavin)
+ * NCSI [v1](http://marc.info/?l=linux-netdev&m=146752399907600&w=2) [v3](https://www.mail-archive.com/netdev@vger.kernel.org/msg120009.html) (Gavin)
  * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
 
 ## In 4.8
