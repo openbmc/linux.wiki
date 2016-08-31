@@ -11,8 +11,7 @@ Welcome to the OpenBMC linux wiki!
  * Vuart (rewrite required?)
 
 ## Submitted for review
- * GPIO (Andrew)
- * Pinmux ([RFC](https://lkml.org/lkml/2016/5/6/25)) (Andrew)
+ * Pinmux and GPIO (https://lkml.org/lkml/2016/8/30/61) (Andrew)
 
 ## Staged for 4.9
  * [NCSI](http://marc.info/?l=linux-netdev&m=146752399907600&w=2) (Gavin)
