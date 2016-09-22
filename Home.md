@@ -10,18 +10,19 @@ Welcome to the OpenBMC linux wiki!
 
 ## Submitted for review
  * I2C (Brendan)
+ * [clocksource driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
 
 ## Staged for 4.9
  * NCSI [v1](http://marc.info/?l=linux-netdev&m=146752399907600&w=2) [v3](https://www.mail-archive.com/netdev@vger.kernel.org/msg120009.html) (Gavin)
- * [clocksource driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
  * Pinmux and GPIO (https://lkml.org/lkml/2016/8/30/61) (Andrew)
  * [ftgmac100 ast2500 support](http://git.kernel.org/cgit/linux/kernel/git/davem/net-next.git/commit/?id=cdd0766d7da19085e88df86d1e5e21d9fe3d374f)
  * BT (Cedric)
 
+
 ## In 4.8
- * [Clocksource](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427936.html) (Joel/Ben)
  * [IRQ controller](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/429111.html) (Joel/Ben)
  * [Watchdog](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/430009.html) (Joel)
+ * [Clocksource](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427936.html) (Joel/Ben)
 
 ## In 4.7
  * [Arch](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427928.html) (Joel)
