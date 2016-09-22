@@ -18,7 +18,6 @@ Welcome to the OpenBMC linux wiki!
  * [ftgmac100 ast2500 support](http://git.kernel.org/cgit/linux/kernel/git/davem/net-next.git/commit/?id=cdd0766d7da19085e88df86d1e5e21d9fe3d374f)
  * BT (Cedric)
 
-
 ## In 4.8
  * [IRQ controller](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/429111.html) (Joel/Ben)
  * [Watchdog](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/430009.html) (Joel)
