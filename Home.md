@@ -17,7 +17,6 @@ Welcome to the OpenBMC linux wiki!
  * Pinmux and GPIO (https://lkml.org/lkml/2016/8/30/61) (Andrew)
  * [ftgmac100 ast2500 support](http://git.kernel.org/cgit/linux/kernel/git/davem/net-next.git/commit/?id=cdd0766d7da19085e88df86d1e5e21d9fe3d374f) (Joel)
  * BT (Cedric)
- * [ftgmac100 ast2500 support](http://git.kernel.org/cgit/linux/kernel/git/davem/net-next.git/commit/?id=cdd0766d7da19085e88df86d1e5e21d9fe3d374f) (Joel)
 
 ## In 4.8
  * [IRQ controller](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/429111.html) (Joel/Ben)
