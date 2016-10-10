@@ -3,6 +3,7 @@ Welcome to the OpenBMC linux wiki!
 ## To write
  * i2c dma
  * LPC
+ * ADC
 
 ## To submit
  * Flash (Milton/Cedric)
