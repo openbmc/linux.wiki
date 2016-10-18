@@ -15,11 +15,11 @@ Welcome to the OpenBMC linux wiki!
 
 ## Staged for 4.10
  * [adm1275 driver fix](https://lkml.org/lkml/2016/10/18/4) (Joel/Yi)
+ * BT (Cedric)
 
 ## In 4.9
  * Pinmux and GPIO (https://lkml.org/lkml/2016/8/30/61) (Andrew)
  * [ftgmac100 ast2500 support](http://git.kernel.org/cgit/linux/kernel/git/davem/net-next.git/commit/?id=cdd0766d7da19085e88df86d1e5e21d9fe3d374f) (Joel)
- * BT (Cedric)
  * NCSI Fixes
 
 ## In 4.8
