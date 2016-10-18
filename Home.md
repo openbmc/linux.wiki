@@ -11,7 +11,7 @@ Welcome to the OpenBMC linux wiki!
 ## Submitted for review
  * I2C (Brendan)
  * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
- * Flash (Milton/Cedric)
+ * [spi-nor](http://lists.infradead.org/pipermail/linux-mtd/2016-October/069726.html) (Cedric)
 
 ## Staged for 4.10
  * [adm1275 driver fix](https://lkml.org/lkml/2016/10/18/4) (Joel/Yi)
