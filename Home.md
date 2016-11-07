@@ -4,6 +4,7 @@ Welcome to the OpenBMC linux wiki!
  * i2c dma
  * LPC
  * ADC
+ * VGA driver
 
 ## To submit
  * Vuart (rewrite required?)
