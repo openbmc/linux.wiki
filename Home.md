@@ -10,7 +10,7 @@ Welcome to the OpenBMC linux wiki!
  * Vuart (rewrite required?)
 
 ## Submitted for review
- * I2C (Brendan)
+ * [I2C](https://patchwork.ozlabs.org/patch/691502/) (Brendan)
  * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
  * [spi-nor](http://lists.infradead.org/pipermail/linux-mtd/2016-October/069726.html) (Cedric)
 
