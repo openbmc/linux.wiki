@@ -5,6 +5,7 @@ Welcome to the OpenBMC linux wiki!
  * LPC
  * ADC
  * VGA driver
+ * pinconf (debouncing, pull strength, IO type added to pinmux driver)
 
 ## To submit
  * Vuart (rewrite required?)
