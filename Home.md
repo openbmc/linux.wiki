@@ -6,7 +6,7 @@ Welcome to the OpenBMC linux wiki!
  * ADC
  * VGA driver
  * pinconf (debouncing, pull strength, IO type added to pinmux driver)
- * ABH controller (required enabling LPC mapping)
+ * AHB controller (required enabling LPC mapping)
 
 ## To submit
  * Vuart (rewrite required?)
