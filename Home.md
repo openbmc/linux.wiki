@@ -21,7 +21,7 @@ Welcome to the OpenBMC linux wiki!
  * [pinctrl enhancements](https://lkml.org/lkml/2016/12/20/68) (Andrew)
  * [spi-nor](http://lists.infradead.org/pipermail/linux-mtd/2016-October/069726.html) (Cedric)
 
-## Staged for 4.10
+## In 4.10
  * [adm1275 driver fix](https://lkml.org/lkml/2016/10/18/4) (Joel/Yi)
 
 ## In 4.9
