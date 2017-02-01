@@ -1,5 +1,12 @@
 This is a list of tests and checks to perform before submitting patches.
 
+## Read the upstream documentation
+
+https://kernelnewbies.org/UpstreamMerge
+https://kernelnewbies.org/FirstKernelPatch
+
+https://www.kernel.org/doc/html/latest/process/submitting-patches.html
+
 ## Review your patch
 
 Take a look at both your patch and the commit message.
