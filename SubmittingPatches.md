@@ -29,28 +29,4 @@ In the kernel source tree there is a script called `checkpatch.pl`. Run your pat
 
 ## Boot in Qemu
 
-The OpenBMC team has created an accurate Qemu model of the Palmetto (ast2400) and Romulus (ast2500). Please test your kernel+device tree changes in both of these machines.
-
-### Building
-```
-$ git clone https://github.com/openbmc/qemu -b aspeed
-$ cd qemu
-$ ./confugure --target-list=arm-softmmu
-$ make
-```
-
-### Booting a kenrel
-```
-~/dev/qemu/cedric/arm-softmmu/qemu-system-arm -m 512 -M romulus-bmc \
-	-nodefaults -nographic -serial stdio \
-	-net nic -net user,hostfwd=:127.0.0.1:2222-:22,hostname=qemu \
-	-drive file=flash-romulus,format=raw,if=mtd \
-	-drive file=flash-romulus,format=raw,if=mtd \
-	-drive file=romulus.pnor,format=raw,if=mtd \
-        -kernel ~/dev/linux/arch/arm/boot/zImage
-        -dtb ~/dev/linux/arch/arm/boot/dts/aspeed-bmc-opp-romulus.dtb
-```
-
-### Booting a kernel with u-boot
-
-TODO: Document how to put the FIT kernel+initramfs into the flash image
+The OpenBMC team has created an accurate Qemu model of the Palmetto (ast2400) and Romulus (ast2500). Please test your kernel+device tree changes in both of these machines. You can read how to in TipsAndTricks.
