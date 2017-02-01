@@ -1,4 +1,4 @@
-Welcome to the OpenBMC linux wiki!
+This page is used by the kernel team to keep track of patches they are working on.
 
 ## To write
  * i2c dma
