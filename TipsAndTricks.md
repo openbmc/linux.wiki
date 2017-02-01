@@ -23,6 +23,32 @@ The cpio can be found in the following yocto output directory:
  build/tmp/deploy/images/palmetto/
 ```
 
+## Testing in u-boot
+
+### Building
+```
+$ git clone https://github.com/openbmc/qemu -b aspeed
+$ cd qemu
+$ ./confugure --target-list=arm-softmmu
+$ make
+```
+
+### Booting a kenrel
+```
+~/dev/qemu/cedric/arm-softmmu/qemu-system-arm -m 512 -M romulus-bmc \
+	-nodefaults -nographic -serial stdio \
+	-net nic -net user,hostfwd=:127.0.0.1:2222-:22,hostname=qemu \
+	-drive file=flash-romulus,format=raw,if=mtd \
+	-drive file=flash-romulus,format=raw,if=mtd \
+	-drive file=romulus.pnor,format=raw,if=mtd \
+        -kernel ~/dev/linux/arch/arm/boot/zImage
+        -dtb ~/dev/linux/arch/arm/boot/dts/aspeed-bmc-opp-romulus.dtb
+```
+
+### Booting a kernel with u-boot
+
+TODO: Document how to put the FIT kernel+initramfs into the flash image
+
 ## Building a uImage
 
 To build a uImage (for example, to netboot):
