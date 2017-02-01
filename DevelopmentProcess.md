@@ -18,7 +18,7 @@ Non-upstreamed patches will be carried until the upstream stable release that oc
 
 However, work doesn't end here: during this time, the patch submitter should keep interacting with the community to get the patch included in the upstream kernel.
 
-After the 30-day cycle, the patch will typically be on its way through the upstream process. Once the patch has been included in an upstream tree, we will switch over to the upstreamed patch. Joel will take responsibility for carrying that patch until a subsequent update moves to a base version that includes the upstreamed change.
+After the 30-day cycle, the patch will typically be on its way through the upstream process. Once the patch has been included in an upstream tree, we will switch over to the upstreamed patch. The OpenBMC kernel maintainers will take responsibility for carrying that patch until a subsequent update moves to a base version that includes the upstream change.
 
 However, if a patch is still not included by that time, it *may* be resubmitted for inclusion in the next 30-day cycle. This is conditional on at least one new revision being sent upstream for further review, demonstrating that the owner is making progress on upstream inclusion.  In order to indicate that the patch should be carried over, the patch owner should re-submit it to the mailing list, with details of upstream progression so far.
 
@@ -32,7 +32,7 @@ Note that this process is not a "free ticket" to 90 days of inclusion in the tre
 
 ## Platform scaling
 
-A consequence of the process above is that we will be including patches that affect platforms that the OpenBMC kenrel team does not necessarily have access to, without outside code review. This means we have no way to test those patches.
+A consequence of the process above is that we will be including patches that affect platforms that the OpenBMC kernel team does not necessarily have access to, without outside code review. This means we have no way to test those patches.
 
 To prevent failures from these carried patches, owners of the patches will be added as code reviewers on the OpenBMC yocto updates.
 
