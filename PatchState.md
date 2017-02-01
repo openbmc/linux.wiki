@@ -1,6 +1,6 @@
 This contains a list of the out-of-tree patches that are being carried according to the [[DevelopmentProcess]].
 
-## Green
+## ![#00ff00](http://placehold.it/15/00ff00/000000?text=+) Green
 
 These patches are being carried for their first cycle. It is expected that at this time they are being reviewed by upstream.
 
@@ -9,7 +9,7 @@ These patches are being carried for their first cycle. It is expected that at th
 | None  |        |                   |
 
 
-## Orange
+## ![#ffa500](http://placehold.it/15/ffa500/000000?text=+) Orange
 
 These patches are being carried for their second cycle. It is expected they are close to being merged upstream.
 
@@ -17,7 +17,7 @@ These patches are being carried for their second cycle. It is expected they are 
 | ---   | ---    | ---               |
 | None  |        |                   |
 
-## Red
+## ![#ff0000](http://placehold.it/15/ff0000/000000?text=+)  Red
 
 These patches are being carried for their third cycle, and will not be considered for inclusion again.
 
