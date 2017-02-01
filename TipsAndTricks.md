@@ -49,6 +49,18 @@ $ make
 
 TODO: Document how to put the FIT kernel+initramfs into the flash image
 
+## Sending patches
+
+When sending patches for inclusion in the OpenBMC tree, use the following:
+
+```
+git format-patch --subject-prefix="PATCH linux dev-4.7" \
+  --to=openbmc@lists.ozlabs.org --to=joel@jms.id.au \
+  origin/dev-4.7
+``` 
+
+If you add `-o dir`, it will put the patch(es) `dir` for you to check, test, and finally use `git send-email` to send.
+
 ## Building a uImage
 
 To build a uImage (for example, to netboot):
