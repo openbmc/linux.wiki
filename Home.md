@@ -5,21 +5,24 @@ Welcome to the OpenBMC linux wiki!
  * ADC
  * VGA driver
  * pinconf (debouncing, pull strength, IO type added to pinmux driver)
- * AHB controller (required enabling LPC mapping)
 
 ## To submit
- * LPC Host Interface Controller (Cyril)
  * Vuart (rewrite required?)
+ * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
 
 ## Submitted for review
- * [I2C](https://patchwork.ozlabs.org/patch/691502/) (Brendan)
- * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
+ * [I2C](https://patchwork.ozlabs.org/patch/691502/) (Brendan) *STALLED*
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
+ * LPC Host Interface Controller (Cyril)
+ * Mailbox (Cyril)
 
 ## Staged for 4.11
  * [LPC bindings](http://www.spinics.net/lists/devicetree/msg155228.html) (Andrew)
  * [pinctrl enhancements](https://lkml.org/lkml/2016/12/20/68) (Andrew)
  * [spi-nor](http://lists.infradead.org/pipermail/linux-mtd/2016-October/069726.html) (Cedric)
+ * [defconfig](http://lists.infradead.org/pipermail/linux-arm-kernel/2017-January/480408.html) (Joel)
+ * [soc](http://lists.infradead.org/pipermail/linux-arm-kernel/2017-January/480409.html) (Joel)
+ * [devicetree](http://lists.infradead.org/pipermail/linux-arm-kernel/2017-January/480411.html) (Joel)
 
 ## In 4.10
  * [adm1275 driver fix](https://lkml.org/lkml/2016/10/18/4) (Joel/Yi)
