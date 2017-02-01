@@ -29,4 +29,4 @@ In the kernel source tree there is a script called `checkpatch.pl`. Run your pat
 
 ## Boot in Qemu
 
-The OpenBMC team has created an accurate Qemu model of the Palmetto (ast2400) and Romulus (ast2500). Please test your kernel+device tree changes in both of these machines. You can read how to in TipsAndTricks.
+The OpenBMC team has created an accurate Qemu model of the Palmetto (ast2400) and Romulus (ast2500). Please test your kernel+device tree changes in both of these machines. You can read how to in [[TipsAndTricks]].
