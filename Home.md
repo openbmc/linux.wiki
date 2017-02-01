@@ -23,6 +23,7 @@ Welcome to the OpenBMC linux wiki!
  * [defconfig](http://lists.infradead.org/pipermail/linux-arm-kernel/2017-January/480408.html) (Joel)
  * [soc](http://lists.infradead.org/pipermail/linux-arm-kernel/2017-January/480409.html) (Joel)
  * [devicetree](http://lists.infradead.org/pipermail/linux-arm-kernel/2017-January/480411.html) (Joel)
+ * [GPIO banks](http://www.mail-archive.com/linux-kernel@vger.kernel.org/msg1319620.html) (Andrew)
 
 ## In 4.10
  * [adm1275 driver fix](https://lkml.org/lkml/2016/10/18/4) (Joel/Yi)
