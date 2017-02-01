@@ -1,6 +1,6 @@
 # Patch State
 
-This contains a list of the out-of-tree patches that are being carried according to the [[DevelopmentProccess]].
+This contains a list of the out-of-tree patches that are being carried according to the [[DevelopmentProcess]].
 
 ## Green
 
