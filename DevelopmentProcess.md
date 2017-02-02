@@ -49,13 +49,13 @@ If no feedback is provided with one week, is it assumed that the update is OK to
  - ensure that patches conform to base-level quality guidelines
    - no warnings from checkpatch
    - does not introduce errors or warnings, for specific defconfigs
-      - aspeed_g4_defconfig
-      - aspeed_g5_defconfig
+      - `aspeed_g4_defconfig`
+      - `aspeed_g5_defconfig`
    - boot test the kernel using the qemu simulation environment
       - At a minimum, the system should boot to a userspace prompt of the OpenBMC userspace
  - submit upstream first
  - submit proposed patches to openbmc@lists.ozlabs.org
-    - This version of hte patch should contain "[PATCH linux <branch>]" in the subject, where <branch> is the name of the current OpenBMC development tree
+    - This version of hte patch should contain `[PATCH linux <branch>]` in the subject, where `<branch>` is the name of the current OpenBMC development tree
  - continue with upstream discusions, by promptly following-up with code review feedback, and post new versions of code regularly
  - if the 30-day expiry date is approaching, re-send to openbmc@lists.ozlabs.org, requesting re-inclusion in the tree, with details of upstream work so far  (just a short sentence in the patch email should be sufficient for this)
  - monitor gerrit review queue for test requests from OpenBMC kernel maintainer
