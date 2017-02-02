@@ -5,6 +5,7 @@ This page is used by the kernel team to keep track of patches they are working o
  * ADC (Rick)
  * VGA driver
  * pinconf (debouncing, pull strength, IO type added to pinmux driver)
+ * CFAM i2c
 
 ## To submit
  * Vuart (rewrite required?)
@@ -15,6 +16,7 @@ This page is used by the kernel team to keep track of patches they are working o
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
  * LPC Host Interface Controller (Cyril)
  * Mailbox (Cyril)
+ * FSI core (Chris Bostic)
 
 ## Staged for 4.11
  * [LPC bindings](http://www.spinics.net/lists/devicetree/msg155228.html) (Andrew)
