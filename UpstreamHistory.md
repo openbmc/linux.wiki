@@ -2,7 +2,7 @@ This page is used by the kernel team to keep track of patches they are working o
 
 ## To write
  * i2c dma
- * ADC
+ * ADC (Rick)
  * VGA driver
  * pinconf (debouncing, pull strength, IO type added to pinmux driver)
 
