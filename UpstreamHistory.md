@@ -14,9 +14,11 @@ This page is used by the kernel team to keep track of patches they are working o
 ## Submitted for review
  * [I2C](https://patchwork.ozlabs.org/patch/691502/) (Brendan) *STALLED*
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
- * LPC Host Interface Controller (Cyril)
+ * [LPC Host Interface Controller](https://lkml.org/lkml/2017/2/16/802) (Cyril)
  * Mailbox (Cyril)
  * FSI core (Chris Bostic)
+ * [GPIO debounce](https://lkml.org/lkml/2017/2/20/315) (Andrew)
+ * [Pinconf]( https://lkml.org/lkml/2017/2/20/314) (Andrew)
 
 ## Staged for 4.11
  * [LPC bindings](http://www.spinics.net/lists/devicetree/msg155228.html) (Andrew)
