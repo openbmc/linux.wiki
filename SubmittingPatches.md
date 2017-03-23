@@ -1,4 +1,4 @@
-This is a list of tests and checks to perform before submitting patches.
+This is a list of tests and checks to perform before submitting patches. 
 
 ## Read the upstream documentation
 
@@ -6,6 +6,22 @@ https://kernelnewbies.org/UpstreamMerge
 https://kernelnewbies.org/FirstKernelPatch
 
 https://www.kernel.org/doc/html/latest/process/submitting-patches.html
+
+## Use the git tools
+
+Git has tools for formatting patches, and talking to your SMTP server to email them out. Here's how to create a patch from the most recent commit in your tree:
+
+```bash
+$ git format-patch --subject-prefix="PATCH linux dev-4.7" \
+  --to="Joel Stanley <joel@jms.id.au>" --to=openbmc@lists.ozlabs.org -1
+```
+And sending it out is a simple as:
+
+```bash
+$ git send-email 0001-arm-aspeed-fix-the-whizbang.patch
+```
+
+This version of hte patch should contain [PATCH linux <branch>] in the subject, where <branch> is the name of the current OpenBMC development tree.
 
 ## Review your patch
 
