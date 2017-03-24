@@ -6,9 +6,29 @@ The current tree is based on 4.10.
 
 These patches are being carried for their first cycle. It is expected that at this time they are being reviewed by upstream.
 
-| Patch | Author | Date of inclusion |
-| ---   | ---    | ---               |
-| None  |        |                   |
+| SHA |                                                      Description |
+| [7b68fa8dc6a3](https://github.com/torvalds/linux/commit/7b68fa8dc6a3fbd586f225b6971ce64095306255) |                      ipmi: bt-bmc: Add ast2500 compatible string |
+| [f26f7746e487](https://github.com/torvalds/linux/commit/f26f7746e487c96fbb411a93befa45d9b6cc3bf6) |                              ARM: dts: aspeed: Add Palmetto hogs |
+| [e03a108881a7](https://github.com/torvalds/linux/commit/e03a108881a794a866e68c6183e5cd2f00d392f5) |                           ARM: configs: aspeed: Bring in configs |
+| [8b48f6a66936](https://github.com/torvalds/linux/commit/8b48f6a669368abbe0e38ba2263a378112921cac) |                               rtc: Add Aspeed AST2400 rtc driver |
+| [969ba225f4bc](https://github.com/torvalds/linux/commit/969ba225f4bcd109e34ae9d6b40429a32e756ed4) |               drivers/serial: Add driver for Aspeed virtual UART |
+| [a34553c1cb94](https://github.com/torvalds/linux/commit/a34553c1cb94bf8f3fb3794cd8667b625d1362ec) |                       drivers/mailbox: Add Aspeed mailbox driver |
+| [59660164aaf6](https://github.com/torvalds/linux/commit/59660164aaf634921c546d7b5551d6c1ae845fbe) |                        ARM: dts: aspeed: add a fastread property |
+| [a6bff367967f](https://github.com/torvalds/linux/commit/a6bff367967f2c9fbbe5b0b22d747a9d5b9150d2) |              mtd: spi-nor: aspeed: remove dummies from keep mask |
+| [c0f3b4a2c0f0](https://github.com/torvalds/linux/commit/c0f3b4a2c0f00d5b267c799dcae59ee59af92c48) |        mtd: spi-nor: add SPI_NOR_DUAL_READ to some flash devices |
+| [efafde5ff968](https://github.com/torvalds/linux/commit/efafde5ff96840ffd9ce627379741b2a005934b5) |      mtd: spi-nor: Add support for Macronix mx66l1g45g spi flash |
+| [495b177ff93a](https://github.com/torvalds/linux/commit/495b177ff93a099a9f47640afa328872c3eab4c5) |      mtd: spi-nor: aspeed: add support for SPI dual IO read mode |
+| [629b0f8b53aa](https://github.com/torvalds/linux/commit/629b0f8b53aad1e6a146489e5b5705e8d0015906) |                            mtd: spi-nor: aspeed: add DMA support |
+| [5150ec64cab9](https://github.com/torvalds/linux/commit/5150ec64cab94cb8f318414e71f800a947a60cd7) |                 ARM: dts: aspeed: update spi controller bindings |
+| [0af38969aef4](https://github.com/torvalds/linux/commit/0af38969aef461a94fb5b9f9d6e4f1a72252149d) |                     ARM: dts: aspeed: Move clocks under SCU node |
+| [268b33502ccb](https://github.com/torvalds/linux/commit/268b33502ccb3c3a4f7098e5a5c02fbd862962dd) |                           clk: aspeed: Add driver for uart clock |
+| [daa3017a3ed3](https://github.com/torvalds/linux/commit/daa3017a3ed3d1ebd772d46a9a7ad44f9e400002) |                      clk: aspeed: Add clock driver for g5 clocks |
+| [5fb4c67fd4e1](https://github.com/torvalds/linux/commit/5fb4c67fd4e13fd22617759d66594e029e6f9ef9) |                      clk: aspeed: Add clock driver for g4 clocks |
+| [77bdb70c2125](https://github.com/torvalds/linux/commit/77bdb70c2125c5d34458fd229315977650c88c1d) |                                      clk: Add Aspeed common code |
+| [af6a9053c0f8](https://github.com/torvalds/linux/commit/af6a9053c0f84e270d7834864f09bdeb8e74ba38) |                            i2c: Add driver for Aspeed i2c master |
+| [901e83964514](https://github.com/torvalds/linux/commit/901e839645146f1031ecc0446ef5e42181b31795) |                            ARM: dts: Add Aspeed BMC device trees |
+| [155a240f7827](https://github.com/torvalds/linux/commit/155a240f78273b60bff1411bc5ce5d89433ef842) |   ARM: aspeed: add debugfs entries to print controller registers |
+| [b31867e28ead](https://github.com/torvalds/linux/commit/b31867e28ead2e8d8e27031719c9ba701ba1c429) |                                      ARM: aspeed: Add board file |
 
 
 ## ![#ffa500](http://placehold.it/15/ffa500/000000?text=+) Orange
