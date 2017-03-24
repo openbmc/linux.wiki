@@ -7,6 +7,7 @@ The current tree is based on 4.10.
 These patches are being carried for their first cycle. It is expected that at this time they are being reviewed by upstream.
 
 | SHA |                                                      Description |
+| ---   | ---    |
 | [7b68fa8dc6a3](https://github.com/torvalds/linux/commit/7b68fa8dc6a3fbd586f225b6971ce64095306255) |                      ipmi: bt-bmc: Add ast2500 compatible string |
 | [f26f7746e487](https://github.com/torvalds/linux/commit/f26f7746e487c96fbb411a93befa45d9b6cc3bf6) |                              ARM: dts: aspeed: Add Palmetto hogs |
 | [e03a108881a7](https://github.com/torvalds/linux/commit/e03a108881a794a866e68c6183e5cd2f00d392f5) |                           ARM: configs: aspeed: Bring in configs |
