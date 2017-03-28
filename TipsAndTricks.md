@@ -82,3 +82,23 @@ cat obj/arch/arm/boot/zImage \
     -a 0x40008000 -e 0x40008000 -n $USER-`date +%Y%m%d%H%M` \
     -d obj/aspeed-zimage obj/uImage
 ```
+
+## Using FIT and OpenBMC
+
+Use these instructions to test on the ast2500 with OpenBMC userspace. OpenBMC userspace is slow to boot, but allows you to test interactions with the host booting. Note that we're grabbing the witherspoon initrd, but they're all the same, so it will work on any ast2500 machine.
+
+1. `git clone https://github.com/openbmc/linux -b dev-4.10`
+1. `cd linux`
+1. `wget http://ozlabs.org/~joel/openbmc.its`. Edit the dtb path to point to the machine you're testing on.
+1. `wget https://openpower.xyz/job/openbmc-build/distro=ubuntu,target=witherspoon/lastSuccessfulBuild/artifact/images/witherspoon/obmc-phosphor-initramfs-witherspoon.cpio.lzma`
+1. `make aspeed_g5_defconfig`
+1. `mkimage -f openbmc.its thingy`
+1. Place `thingy` in your tftp directory
+
+Jump on the target machine:
+
+1. On the machine you're testing on, jump on a serial console and type `reboot`.
+1. `tftp thingy`
+1. `bootm`
+
+This will boot your FIT image with the OpenBMC initrd, which then loads the OpenBMC userspace from flash.
