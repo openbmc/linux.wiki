@@ -2,14 +2,18 @@ This page is used by the kernel team to keep track of patches they are working o
 
 ## To write
  * i2c dma
- * ADC (Rick)
- * VGA driver
- * pinconf (debouncing, pull strength, IO type added to pinmux driver)
- * CFAM i2c
+ * Framebuffer (DRM)
+ * USB slave (UDC)
+ * USB host (OHCI)
+ * Video compression engine
+ * Video capture
+ * Crypto engine
 
 ## To submit
  * Vuart (rewrite required?)
  * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
+ * CFAM i2c
+ * [Random number](https://github.com/shenki/linux/commit/e79264370be26c461f17bba326e8014500de9373) (Joel)
 
 ## Submitted for review
  * [I2C](https://patchwork.ozlabs.org/patch/691502/) (Brendan) *STALLED*
@@ -18,6 +22,7 @@ This page is used by the kernel team to keep track of patches they are working o
  * FSI core (Chris Bostic)
  * [GPIO debounce](https://lkml.org/lkml/2017/2/20/315) (Andrew)
  * [Pinconf]( https://lkml.org/lkml/2017/2/20/314) (Andrew)
+ * ADC (Rick)
 
 ## Staged for 4.12
  * [LPC Host Interface Controller](https://lkml.org/lkml/2017/2/16/802) (Cyril)
