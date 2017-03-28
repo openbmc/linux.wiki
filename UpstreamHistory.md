@@ -10,19 +10,19 @@ This page is used by the kernel team to keep track of patches they are working o
  * Crypto engine
 
 ## To submit
- * Vuart (rewrite required?)
  * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
  * CFAM i2c
  * [Random number](https://github.com/shenki/linux/commit/e79264370be26c461f17bba326e8014500de9373) (Joel)
 
 ## Submitted for review
- * [I2C](https://patchwork.ozlabs.org/patch/691502/) (Brendan) *STALLED*
+ * I2C [v4](https://patchwork.ozlabs.org/patch/691502/)[v6](https://lkml.org/lkml/2017/3/28/18) (Brendan)
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
  * Mailbox (Cyril)
  * FSI core (Chris Bostic)
  * [GPIO debounce](https://lkml.org/lkml/2017/2/20/315) (Andrew)
  * [Pinconf]( https://lkml.org/lkml/2017/2/20/314) (Andrew)
- * ADC (Rick)
+ * ADC [v4](http://patchwork.ozlabs.org/patch/742865/) (Rick)
+ * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) (Joel/Jk)
 
 ## Staged for 4.12
  * [LPC Host Interface Controller](https://lkml.org/lkml/2017/2/16/802) (Cyril)
