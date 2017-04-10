@@ -21,11 +21,11 @@ This page is used by the kernel team to keep track of patches they are working o
  * FSI core (Chris Bostic)
  * [GPIO debounce](https://lkml.org/lkml/2017/2/20/315) (Andrew)
  * [Pinconf]( https://lkml.org/lkml/2017/2/20/314) (Andrew)
- * ADC [v4](http://patchwork.ozlabs.org/patch/742865/) (Rick)
  * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) (Joel/Jk)
 
 ## Staged for 4.12
  * [LPC Host Interface Controller](https://lkml.org/lkml/2017/2/16/802) (Cyril)
+ * ADC [v4](http://patchwork.ozlabs.org/patch/742865/) (Rick)
 
 ## Staged for 4.11
  * [LPC bindings](http://www.spinics.net/lists/devicetree/msg155228.html) (Andrew)
