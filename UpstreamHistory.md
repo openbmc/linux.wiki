@@ -15,11 +15,11 @@ This page is used by the kernel team to keep track of patches they are working o
  * [Random number](https://github.com/shenki/linux/commit/e79264370be26c461f17bba326e8014500de9373) (Joel)
 
 ## Submitted for review
- * I2C [v4](https://patchwork.ozlabs.org/patch/691502/)[v6](https://lkml.org/lkml/2017/3/28/18) (Brendan)
+ * I2C [v4](https://patchwork.ozlabs.org/patch/691502/) [v6](https://lkml.org/lkml/2017/3/28/18) (Brendan)
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
  * Mailbox (Cyril)
  * FSI core (Chris Bostic)
- * Vuart [v1](https://lkml.org/lkml/2017/3/28/54)[v4](https://lkml.org/lkml/2017/5/2/79) (Joel/Jk)
+ * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) [v4](https://lkml.org/lkml/2017/5/2/79) (Joel/Jk)
  * dps310 [v1](http://marc.info/?l=linux-iio&m=149388239905420&w=2) (Joel)
 
 ## Staged for 4.12
