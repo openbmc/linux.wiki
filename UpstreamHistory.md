@@ -19,15 +19,16 @@ This page is used by the kernel team to keep track of patches they are working o
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
  * Mailbox (Cyril)
  * FSI core (Chris Bostic)
- * [GPIO debounce](https://lkml.org/lkml/2017/2/20/315) (Andrew)
- * [Pinconf]( https://lkml.org/lkml/2017/2/20/314) (Andrew)
- * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) (Joel/Jk)
+ * Vuart [v1](https://lkml.org/lkml/2017/3/28/54)[v4](https://lkml.org/lkml/2017/5/2/79) (Joel/Jk)
+ * dps310 [v1](http://marc.info/?l=linux-iio&m=149388239905420&w=2) (Joel)
 
 ## Staged for 4.12
  * [LPC Host Interface Controller](https://lkml.org/lkml/2017/2/16/802) (Cyril)
  * ADC [v4](http://patchwork.ozlabs.org/patch/742865/) (Rick)
+ * [GPIO debounce](https://lkml.org/lkml/2017/2/20/315) (Andrew)
+ * [Pinconf]( https://lkml.org/lkml/2017/2/20/314) (Andrew)
 
-## Staged for 4.11
+## In 4.11
  * [LPC bindings](http://www.spinics.net/lists/devicetree/msg155228.html) (Andrew)
  * [pinctrl enhancements](https://lkml.org/lkml/2016/12/20/68) (Andrew)
  * [spi-nor](http://lists.infradead.org/pipermail/linux-mtd/2016-October/069726.html) (Cedric)
