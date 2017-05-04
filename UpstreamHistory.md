@@ -20,7 +20,7 @@ This page is used by the kernel team to keep track of patches they are working o
  * Mailbox (Cyril)
  * FSI core (Chris Bostic)
  * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) [v4](https://lkml.org/lkml/2017/5/2/79) (Joel/Jk)
- * dps310 [v1](http://marc.info/?l=linux-iio&m=149388239905420&w=2) (Joel)
+ * dps310 [v1](https://patchwork.kernel.org/patch/9710865/) (Joel)
 
 ## Staged for 4.12
  * [LPC Host Interface Controller](https://lkml.org/lkml/2017/2/16/802) (Cyril)
