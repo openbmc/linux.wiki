@@ -22,7 +22,7 @@ This page is used by the kernel team to keep track of patches they are working o
  * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) [v4](https://lkml.org/lkml/2017/5/2/79) (Joel/Jk)
  * dps310 [v1](https://patchwork.kernel.org/patch/9710865/) (Joel)
 
-## Staged for 4.12
+## In 4.12
  * [LPC Host Interface Controller](https://lkml.org/lkml/2017/2/16/802) (Cyril)
  * ADC [v4](http://patchwork.ozlabs.org/patch/742865/) (Rick)
  * [GPIO debounce](https://lkml.org/lkml/2017/2/20/315) (Andrew)
