@@ -2,9 +2,9 @@ This page is used by the kernel team to keep track of patches they are working o
 
 ## To write
  * i2c dma
+ * i2c mulit master (Google?)
  * Framebuffer (DRM)
- * USB slave (UDC)
- * USB host (OHCI)
+ * USB slave (UDC) (Benh)
  * Video compression engine
  * Video capture
  * Crypto engine
@@ -15,12 +15,15 @@ This page is used by the kernel team to keep track of patches they are working o
  * [Random number](https://github.com/shenki/linux/commit/e79264370be26c461f17bba326e8014500de9373) (Joel)
 
 ## Submitted for review
- * I2C [v4](https://patchwork.ozlabs.org/patch/691502/) [v6](https://lkml.org/lkml/2017/3/28/18) (Brendan)
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
  * Mailbox (Cyril)
  * FSI core (Chris Bostic)
- * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) [v4](https://lkml.org/lkml/2017/5/2/79) (Joel/Jk)
  * dps310 [v1](https://patchwork.kernel.org/patch/9710865/) (Joel)
+ * I2C [v4](https://patchwork.ozlabs.org/patch/691502/) [v6](https://lkml.org/lkml/2017/3/28/18) [v10](https://lkml.org/lkml/2017/6/2/804) (Brendan)
+
+## Staged for 4.13
+ *  USB host (OHCI) (Benh)
+ * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) [v4](https://lkml.org/lkml/2017/5/2/79) (Joel/Jk)
 
 ## In 4.12
  * [LPC Host Interface Controller](https://lkml.org/lkml/2017/2/16/802) (Cyril)
