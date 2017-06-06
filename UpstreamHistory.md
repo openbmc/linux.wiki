@@ -22,7 +22,7 @@ This page is used by the kernel team to keep track of patches they are working o
  * I2C [v4](https://patchwork.ozlabs.org/patch/691502/) [v6](https://lkml.org/lkml/2017/3/28/18) [v10](https://lkml.org/lkml/2017/6/2/804) (Brendan)
 
 ## Staged for 4.13
- *  USB host (OHCI) (Benh)
+ *  USB host (OHCI) [v2](https://www.spinics.net/lists/linux-usb/msg157368.html) (Benh)
  * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) [v4](https://lkml.org/lkml/2017/5/2/79) (Joel/Jk)
 
 ## In 4.12
