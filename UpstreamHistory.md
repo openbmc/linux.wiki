@@ -20,6 +20,7 @@ This page is used by the kernel team to keep track of patches they are working o
  * FSI core (Chris Bostic)
  * dps310 [v1](https://patchwork.kernel.org/patch/9710865/) (Joel)
  * I2C [v4](https://patchwork.ozlabs.org/patch/691502/) [v6](https://lkml.org/lkml/2017/3/28/18) [v10](https://lkml.org/lkml/2017/6/2/804) (Brendan)
+ * max31785 [v3](http://patchwork.ozlabs.org/patch/771661/) (Andrew)
 
 ## Staged for 4.13
  *  USB host (OHCI) [v2](https://www.spinics.net/lists/linux-usb/msg157368.html) (Benh)
