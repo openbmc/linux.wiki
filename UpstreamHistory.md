@@ -7,6 +7,7 @@ This page is used by the kernel team to keep track of patches they are working o
  * Video compression engine
  * Video capture
  * Crypto engine
+ * GPIO reset tolerance support
 
 ## To submit
  * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
