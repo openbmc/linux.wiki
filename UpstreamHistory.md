@@ -20,6 +20,7 @@ This page is used by the kernel team to keep track of patches they are working o
  * max31785 (https://lkml.org/lkml/2017/7/27/116) (Andrew)
 
 ## Staged for 4.14
+ * None
 
 ## In 4.13
  * FSI core (Chris Bostic)
