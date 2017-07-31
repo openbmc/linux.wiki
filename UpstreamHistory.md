@@ -2,9 +2,8 @@ This page is used by the kernel team to keep track of patches they are working o
 
 ## To write
  * i2c dma
- * i2c mulit master (Google?)
+ * i2c multi master (Google?)
  * Framebuffer (DRM)
- * USB slave (UDC) (Benh)
  * Video compression engine
  * Video capture
  * Crypto engine
@@ -12,18 +11,20 @@ This page is used by the kernel team to keep track of patches they are working o
 ## To submit
  * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
  * CFAM i2c
- * [Random number](https://github.com/shenki/linux/commit/e79264370be26c461f17bba326e8014500de9373) (Joel)
 
 ## Submitted for review
+ * [USB slave (UDC)](https://www.spinics.net/lists/linux-usb/msg158837.html) (Benh)
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
  * Mailbox (Cyril)
- * FSI core (Chris Bostic)
  * dps310 [v1](https://patchwork.kernel.org/patch/9710865/) (Joel)
- * I2C [v4](https://patchwork.ozlabs.org/patch/691502/) [v6](https://lkml.org/lkml/2017/3/28/18) [v10](https://lkml.org/lkml/2017/6/2/804) (Brendan)
- * max31785 [v3](http://patchwork.ozlabs.org/patch/771661/) (Andrew)
+ * max31785 (https://lkml.org/lkml/2017/7/27/116) (Andrew)
 
-## Staged for 4.13
- *  USB host (OHCI) [v2](https://www.spinics.net/lists/linux-usb/msg157368.html) (Benh)
+## Staged for 4.14
+
+## In 4.13
+ * FSI core (Chris Bostic)
+ * I2C [v11](https://lkml.org/lkml/2017/6/20/945) (Brendan)
+ * USB host (OHCI) [v2](https://www.spinics.net/lists/linux-usb/msg157368.html) (Benh)
  * Vuart [v1](https://lkml.org/lkml/2017/3/28/54) [v4](https://lkml.org/lkml/2017/5/2/79) (Joel/Jk)
 
 ## In 4.12
