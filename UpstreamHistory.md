@@ -18,7 +18,8 @@ This page is used by the kernel team to keep track of patches they are working o
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
  * Mailbox (Cyril)
  * dps310 [v1](https://patchwork.kernel.org/patch/9710865/) (Joel)
- * max31785 (https://lkml.org/lkml/2017/7/27/116) (Andrew)
+ * [max31785 (pmbus)](https://lkml.org/lkml/2017/7/27/116) (Andrew)
+ * [pinctrl support for USB](https://www.spinics.net/lists/devicetree/msg186009.html) (Andrew)
 
 ## Staged for 4.14
  * None
