@@ -13,6 +13,7 @@ $ cd linux-aspeed
 $ wget http://ozlabs.org/~joel/0001-ARM-dts-aspeed-evb-Enable-EEPROM-i2c-slave.patch
 $ patch -p1 < 0001-ARM-dts-aspeed-evb-Enable-EEPROM-i2c-slave.patch
 ```
+
 ### Build the kernel and fit image
 Use your favourite FIT and initrd or root file system.
 ```
@@ -21,6 +22,7 @@ $ make aspeed_g5_defconfig
 $ make
 $ mkimage -f evb.fit evb
 ```
+
 ### Boot the 'evb' fit image on your evb
 
 ### Bind the drivers
@@ -50,6 +52,7 @@ $ mkimage -f evb.fit evb
 60: -- -- -- -- UU -- -- -- -- -- -- -- -- -- -- --                                                      
 70: -- -- -- -- -- -- -- --
 ```
+
 ### Find the eeprom sysfs files
 ```
 # find /sys/devices/ -name slave-eeprom
@@ -67,6 +70,7 @@ And the 'host' side of the eeprom is here. The one on bus i2c-3 is the real EEPR
 # HOST=/sys/devices/platform/ahb/ahb:apb/ahb:apb:i2c@1e78a000/1e78a0c0.i2c-bus/i2c-2/2-0064/eeprom
 # SLAVE=/sys/devices/platform/ahb/ahb:apb/ahb:apb:i2c@1e78a000/1e78a0c0.i2c-bus/i2c-2/2-0064/slave-eeprom
 ```
+
 ### Write to one, and see it appear in the other
 ```
 # echo "How about a nice game of chess?" > $SLAVE
