@@ -7,10 +7,8 @@ This page is used by the kernel team to keep track of patches they are working o
  * Video compression engine
  * Video capture
  * Crypto engine
- * GPIO reset tolerance support
 
 ## To submit
- * [clk driver](http://lists.infradead.org/pipermail/linux-arm-kernel/2016-May/427931.html) (Joel)
  * CFAM i2c
 
 ## Submitted for review
@@ -18,11 +16,17 @@ This page is used by the kernel team to keep track of patches they are working o
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
  * Mailbox (Cyril)
  * dps310 [v1](https://patchwork.kernel.org/patch/9710865/) (Joel)
- * [max31785 (pmbus)](https://lkml.org/lkml/2017/7/27/116) (Andrew)
- * [pinctrl support for USB](https://www.spinics.net/lists/devicetree/msg186009.html) (Andrew)
 
-## Staged for 4.14
- * None
+## Staged for 4.16
+ * [clk driver](https://www.spinics.net/lists/arm-kernel/msg625014.html) (Joel)
+ * [PMBus core enhancements and MAX31785 control](https://www.spinics.net/lists/kernel/msg2652538.html) (Andrew)
+ * [GPIO reset tolerance](https://www.spinics.net/lists/kernel/msg2661587.html) (Andrew)
+
+## In 4.15
+ * [MAX31785 monitoring](https://www.spinics.net/lists/devicetree/msg200930.html) (Andrew)
+
+## In 4.14
+ * [pinctrl support for USB](https://www.spinics.net/lists/devicetree/msg186009.html) (Andrew)
 
 ## In 4.13
  * FSI core (Chris Bostic)
