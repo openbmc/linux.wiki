@@ -7,15 +7,22 @@ This page is used by the kernel team to keep track of patches they are working o
  * Video compression engine
  * Video capture
  * Crypto engine
+ * SDHCI
+ * PCIe
 
 ## To submit
  * CFAM i2c
-
+ * Serial GPIO
+ 
 ## Submitted for review
  * [USB slave (UDC)](https://www.spinics.net/lists/linux-usb/msg158837.html) (Benh)
  * [OCC driver](https://lwn.net/Articles/710365/) (Eddie / Andrew)
  * Mailbox (Cyril)
  * dps310 [v1](https://patchwork.kernel.org/patch/9710865/) (Joel)
+ * JTAG (https://lkml.org/lkml/2017/12/25/75) (Oleksandr)
+ * eSPI (Intel)
+ * PECI (Intel)
+ * KCS (Intel)
 
 ## Staged for 4.16
  * [clk driver](https://www.spinics.net/lists/arm-kernel/msg625014.html) (Joel)
