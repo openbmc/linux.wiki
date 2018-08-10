@@ -29,7 +29,7 @@ The cpio can be found in the following yocto output directory:
 ```
 $ git clone https://github.com/openbmc/qemu -b aspeed
 $ cd qemu
-$ ./confugure --target-list=arm-softmmu
+$ ./configure --target-list=arm-softmmu
 $ make
 ```
 
