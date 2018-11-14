@@ -12,7 +12,7 @@ https://www.kernel.org/doc/html/latest/process/submitting-patches.html
 Git has tools for formatting patches, and talking to your SMTP server to email them out. Here's how to create a patch from the most recent commit in your tree:
 
 ```bash
-$ git format-patch --subject-prefix="PATCH linux dev-4.13" \
+$ git format-patch --subject-prefix="PATCH linux dev-4.18" \
   --to="Joel Stanley <joel@jms.id.au>" --to=openbmc@lists.ozlabs.org -1
 ```
 And sending it out is a simple as:
