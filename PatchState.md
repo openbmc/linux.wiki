@@ -1,6 +1,6 @@
 This contains a list of the out-of-tree patches that are being carried according to the [[DevelopmentProcess]].
 
-The current tree is based on 4.10.
+The current tree is based on 5.0.
 
 ## ![#00ff00](http://placehold.it/15/00ff00/000000?text=+) Green
 
