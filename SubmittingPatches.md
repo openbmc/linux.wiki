@@ -12,7 +12,7 @@ https://www.kernel.org/doc/html/latest/process/submitting-patches.html
 Git has tools for formatting patches, and talking to your SMTP server to email them out. Here's how to create a patch from the most recent commit in your tree:
 
 ```bash
-$ git format-patch --subject-prefix="PATCH linux dev-5.0" \
+$ git format-patch --subject-prefix="PATCH linux dev-5.3" \
   --to="Joel Stanley <joel@jms.id.au>" --to=openbmc@lists.ozlabs.org -1
 ```
 And sending it out is a simple as:
@@ -21,7 +21,7 @@ And sending it out is a simple as:
 $ git send-email 0001-arm-aspeed-fix-the-whizbang.patch
 ```
 
-This version of hte patch should contain [PATCH linux <branch>] in the subject, where <branch> is the name of the current OpenBMC development tree.
+This version of the patch should contain [PATCH linux <branch>] in the subject, where <branch> is the name of the current OpenBMC development tree.
 
 ## Review your patch
 
